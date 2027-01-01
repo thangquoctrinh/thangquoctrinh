@@ -1,6 +1,6 @@
 ### Hi there, I'm Thang Trinh Quoc 👋
 
-🎓 **Mechatronics Engineering Student** focusing on **Robotics & Embedded Systems**.
+🎓 **Mechatronics Engineering Student** focusing on **Robotics & Embedded Systems** at **Ho Chi Minh City University of Technology (BKU)**
 
 #### 🔧 Skills & Tools
 - **Programming:** C, C++, Python, MATLAB
