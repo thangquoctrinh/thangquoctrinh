@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi there, I'm Thang Trinh Quoc 👋
 
-<!--
-**thangquoctrinh/thangquoctrinh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Mechatronics Engineering Student** focusing on **Robotics & Embedded Systems**.
 
-Here are some ideas to get you started:
+#### 🔧 Skills & Tools
+- **Programming:** C, C++, Python, MATLAB
+- **Embedded / Robotics:** Arduino, ESP32, STM32, ROS / ROS2
+- **CAD & Electronics:** SolidWorks, KiCad / Altium Designer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Currently Working On
+- Building and documenting small robotics & control projects.
+
+#### 📫 Contact
+- Email: trinhquocthang72@gmail.com
